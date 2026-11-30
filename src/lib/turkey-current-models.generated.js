@@ -1,6 +1,6 @@
 // AUTO-GENERATED. DO NOT HAND-EDIT.
 // Source: https://www.sifirarababul.com/markalar
-// Refreshed: 2026-11-23T10:56:45.685Z
+// Refreshed: 2026-11-30T11:56:11.308Z
 export const turkeyCurrentModelRegistry = [
   {
     "make": "Alfa Romeo",
@@ -104,10 +104,9 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "modeli, ₺1.999.900",
       "SUV tercihi ₺1.999.900",
-      "Tiggo",
       "Tiggo 7",
-      "Tiggo 8",
-      "Tiggo 8 ( Comfort4x21.6 TGDI 145hp 7DCT ), ₺1.999.900"
+      "Tiggo 7 ( Comfort ), ₺1.999.900",
+      "Tiggo 8"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -170,7 +169,9 @@ export const turkeyCurrentModelRegistry = [
       "600",
       "Egea Cross",
       "Egea Sedan",
+      "Fastback",
       "Grande Panda",
+      "Grizzly",
       "modeli, ₺559.900",
       "SUV tercihi ₺1.494.900",
       "Topolino",
@@ -198,11 +199,11 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "CR-V",
       "HR-V",
-      "HR-V ( Elegance ), ₺2.600.000",
+      "HR-V ( Elegance ), ₺2.389.000",
       "Jazz",
-      "modeli, ₺2.600.000",
+      "modeli, ₺2.389.000",
       "Prelude",
-      "SUV tercihi ₺2.600.000",
+      "SUV tercihi ₺2.389.000",
       "ZR-V"
     ],
     "source": "SifirArabaBul-2026"
@@ -377,7 +378,7 @@ export const turkeyCurrentModelRegistry = [
       "Juke",
       "modeli, ₺1.442.400",
       "Qashqai",
-      "SUV tercihi ₺1.580.000",
+      "SUV tercihi ₺1.999.000",
       "Townstar",
       "Townstar ( L1 Visia ), ₺1.442.400",
       "Townstar Combi",
