@@ -1,6 +1,6 @@
 // AUTO-GENERATED. DO NOT HAND-EDIT.
 // Source: https://www.sifirarababul.com/markalar
-// Refreshed: 2026-11-30T11:56:11.308Z
+// Refreshed: 2026-12-07T11:48:40.899Z
 export const turkeyCurrentModelRegistry = [
   {
     "make": "Alfa Romeo",
@@ -18,20 +18,20 @@ export const turkeyCurrentModelRegistry = [
     "make": "Audi",
     "models": [
       "A3",
-      "A3 ( A3 Sportback TFSI 110 kW Advanced S tronic ), ₺3.614.616",
+      "A3 ( A3 Sportback TFSI 110 kW Advanced S tronic ), ₺3.614.716",
       "A5",
       "A6",
       "A6 e-tron",
       "A8",
       "e-tron GT",
-      "modeli, ₺3.614.616",
+      "modeli, ₺3.614.716",
       "Q3",
       "Q4 e-tron",
       "Q5",
       "Q6 e-tron",
       "Q7",
       "Q8",
-      "SUV tercihi ₺4.832.664"
+      "SUV tercihi ₺4.832.764"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -65,6 +65,7 @@ export const turkeyCurrentModelRegistry = [
       "iX2 eDrive20",
       "iX3 50 xDrive",
       "M2",
+      "M2 M xDrive",
       "M3 Sedan Competition M xDrive",
       "M3 Touring M xDrive",
       "M4 Competition Cabrio M xDrive",
@@ -79,6 +80,7 @@ export const turkeyCurrentModelRegistry = [
       "X2 M35i xDrive",
       "X2 sDrive20i",
       "X3 20",
+      "X5 40 xDrive",
       "X5 M Competition",
       "X5 xDrive40d",
       "X6 M Competition",
@@ -131,9 +133,9 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "Formentor",
       "Leon",
-      "Leon ( e TSI ACT Impulse ), ₺2.755.000",
-      "modeli, ₺2.755.000",
-      "SUV tercihi ₺2.860.000",
+      "Leon ( e TSI ACT Impulse ), ₺2.755.100",
+      "modeli, ₺2.755.100",
+      "SUV tercihi ₺2.860.100",
       "Terramar"
     ],
     "source": "SifirArabaBul-2026"
@@ -172,10 +174,10 @@ export const turkeyCurrentModelRegistry = [
       "Fastback",
       "Grande Panda",
       "Grizzly",
-      "modeli, ₺559.900",
-      "SUV tercihi ₺1.494.900",
+      "modeli, ₺579.900",
+      "SUV tercihi ₺1.499.000",
       "Topolino",
-      "Topolino ( Topolino 5.4 Kwh Otomatik ), ₺559.900"
+      "Topolino ( Topolino 5.4 Kwh Otomatik ), ₺579.900"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -265,11 +267,11 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "Discovery",
       "Discovery Sport",
-      "modeli, ₺8.166.254",
+      "modeli, ₺8.166.653",
       "Range Rover Evoque",
-      "Range Rover Evoque ( S ), ₺8.166.254",
+      "Range Rover Evoque ( S ), ₺8.166.653",
       "Range Rover Velar",
-      "SUV tercihi ₺8.166.254"
+      "SUV tercihi ₺8.166.653"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -326,6 +328,8 @@ export const turkeyCurrentModelRegistry = [
       "GLE 300 d 4MATIC Coupé",
       "GLS 450 d 4MATIC",
       "GT 43",
+      "GT 55 4-Kapı Coupé",
+      "GT 63 4-Kapı Coupé",
       "GT 63 4MATIC+",
       "GT 63 PRO 4MATIC+",
       "Mercedes-Maybach GLS 600",
@@ -336,7 +340,7 @@ export const turkeyCurrentModelRegistry = [
       "S 500 4MATIC L",
       "SL 43",
       "SL 63 4MATIC+",
-      "SUV tercihi ₺4.612.000"
+      "SUV tercihi ₺4.555.000"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -357,7 +361,7 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "Cooper 3 Kapı",
       "Cooper 5 Kapı",
-      "Cooper 5 Kapı ( Favoured ), ₺3.432.200",
+      "Cooper 5 Kapı ( Favoured ), ₺3.432.300",
       "Cooper S 3 Kapı",
       "Cooper S Cabrio",
       "Countryman C",
@@ -365,8 +369,8 @@ export const turkeyCurrentModelRegistry = [
       "John Cooper Works",
       "John Cooper Works Cabrio",
       "John Cooper Works Countryman ALL4",
-      "modeli, ₺3.432.200",
-      "SUV tercihi ₺3.999.900",
+      "modeli, ₺3.432.300",
+      "SUV tercihi ₺4.000.000",
       "Tamamen Elektrikli Countryman E",
       "Tamamen Elektrikli Countryman SE ALL4"
     ],
@@ -376,11 +380,11 @@ export const turkeyCurrentModelRegistry = [
     "make": "Nissan",
     "models": [
       "Juke",
-      "modeli, ₺1.442.400",
+      "modeli, ₺1.187.800",
       "Qashqai",
       "SUV tercihi ₺1.999.000",
       "Townstar",
-      "Townstar ( L1 Visia ), ₺1.442.400",
+      "Townstar ( L1 Visia ), ₺1.187.800",
       "Townstar Combi",
       "X-Trail"
     ],
@@ -486,10 +490,10 @@ export const turkeyCurrentModelRegistry = [
       "Arona",
       "Ateca",
       "Ibiza",
-      "Ibiza ( TSI Style Plus ), ₺1.985.000",
+      "Ibiza ( TSI Style Plus ), ₺1.985.100",
       "Leon",
-      "modeli, ₺1.985.000",
-      "SUV tercihi ₺2.050.000"
+      "modeli, ₺1.985.100",
+      "SUV tercihi ₺2.050.100"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -516,10 +520,10 @@ export const turkeyCurrentModelRegistry = [
     "make": "Subaru",
     "models": [
       "Crosstrek",
-      "Crosstrek ( Xclusive ), ₺3.919.900",
+      "Crosstrek ( Xclusive ), ₺3.977.671",
       "Forester",
-      "modeli, ₺3.919.900",
-      "SUV tercihi ₺3.919.900"
+      "modeli, ₺3.977.671",
+      "SUV tercihi ₺3.977.671"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -565,11 +569,11 @@ export const turkeyCurrentModelRegistry = [
       "Corolla Hybrid",
       "Hilux",
       "Land Cruiser Prado",
-      "modeli, ₺1.216.000",
+      "modeli, ₺1.275.000",
       "Proace",
       "Proace City",
       "Proace City Cargo",
-      "Proace City Cargo ( D Vision ), ₺1.216.000",
+      "Proace City Cargo ( D Vision ), ₺1.275.000",
       "Proace Verso",
       "SUV tercihi ₺2.290.000",
       "Toyota C-HR Hybrid",

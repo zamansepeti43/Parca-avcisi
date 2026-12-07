@@ -2617,10 +2617,8 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/terracan</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/tiburon</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/trajet</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/tucson-ix35lm</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/tucson</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/tuscani</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/tuscon</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/universe</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/veloster</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/hyundai/venue</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -2955,9 +2953,9 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b-series</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b2000</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b2200</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b2300</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b2500</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b2600</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b3000-ffv</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b3000</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/b4000</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mazda/biante</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -3476,7 +3474,6 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/conecto</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/coupe</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/cs</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/d</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/daimler</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/daimlerchrysler</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/mercedes-benz/diesel</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -5148,6 +5145,7 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/auris-touring-sports</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/auris</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/avalon</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://parca-avcisi.vercel.app/arac/toyota/avensis-verso</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/avensis</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/axio</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/aygo-x</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -5186,6 +5184,7 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corolla-levin</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corolla-rumion</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corolla-se</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corolla-verso</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corolla</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corona-1700</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/corona</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -5344,6 +5343,7 @@
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/wish</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/yaris-ativ</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/yaris-cross</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://parca-avcisi.vercel.app/arac/toyota/yaris-verso</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/toyota/yaris</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/volkswagen/1100</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://parca-avcisi.vercel.app/arac/volkswagen/1200-beetle</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>

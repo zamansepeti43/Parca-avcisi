@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06",
+  "version": "2026-12-07",
   "scope": "TR-first vehicle catalog",
   "policy": "No inferred fitment; explicit source provenance is preserved.",
   "sources": [
@@ -25,9 +25,9 @@
     }
   ],
   "counts": {
-    "records": 7467,
+    "records": 7470,
     "makes": 39,
-    "models": 5713
+    "models": 5715
   },
   "records": [
     {
@@ -4728,7 +4728,7 @@
       "type": "Otomobil",
       "make": "Audi",
       "model": "E-Tron",
-      "body": "hatchback",
+      "body": "suv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -27088,6 +27088,21 @@
       ]
     },
     {
+      "type": "Otomobil",
+      "make": "Ford",
+      "model": "E-250",
+      "body": "hatchback",
+      "years": [],
+      "engines": [],
+      "fuels": [],
+      "transmissions": [],
+      "trims": [],
+      "engineDetails": [],
+      "provenance": [
+        "VehiclesDB"
+      ]
+    },
+    {
       "type": "Kamyon",
       "make": "Ford",
       "model": "E-350",
@@ -31068,7 +31083,7 @@
       "type": "Otomobil",
       "make": "Ford",
       "model": "Mustang Mach-E",
-      "body": "hatchback",
+      "body": "suv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -31626,7 +31641,7 @@
       "type": "Otomobil",
       "make": "Ford",
       "model": "Ranger",
-      "body": "hatchback",
+      "body": "pickup",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -56464,7 +56479,7 @@
       "type": "Otomobil",
       "make": "Kia",
       "model": "Carnival",
-      "body": "hatchback",
+      "body": "mpv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -60956,6 +60971,21 @@
       ]
     },
     {
+      "type": "Otomobil",
+      "make": "Mazda",
+      "model": "B2300",
+      "body": "hatchback",
+      "years": [],
+      "engines": [],
+      "fuels": [],
+      "transmissions": [],
+      "trims": [],
+      "engineDetails": [],
+      "provenance": [
+        "VehiclesDB"
+      ]
+    },
+    {
       "type": "Panelvan",
       "make": "Mazda",
       "model": "B2500",
@@ -60973,21 +61003,6 @@
       "type": "Otomobil",
       "make": "Mazda",
       "model": "B2600",
-      "body": "hatchback",
-      "years": [],
-      "engines": [],
-      "fuels": [],
-      "transmissions": [],
-      "trims": [],
-      "engineDetails": [],
-      "provenance": [
-        "VehiclesDB"
-      ]
-    },
-    {
-      "type": "Otomobil",
-      "make": "Mazda",
-      "model": "B3000 Ffv",
       "body": "hatchback",
       "years": [],
       "engines": [],
@@ -70851,21 +70866,6 @@
       ]
     },
     {
-      "type": "Otomobil",
-      "make": "Mercedes-Benz",
-      "model": "D",
-      "body": "sedan",
-      "years": [],
-      "engines": [],
-      "fuels": [],
-      "transmissions": [],
-      "trims": [],
-      "engineDetails": [],
-      "provenance": [
-        "VehiclesDB"
-      ]
-    },
-    {
       "type": "Panelvan",
       "make": "Mercedes-Benz",
       "model": "Daimler",
@@ -78479,7 +78479,7 @@
       "type": "Otomobil",
       "make": "Mitsubishi",
       "model": "Pajero",
-      "body": "hatchback",
+      "body": "suv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -98704,7 +98704,7 @@
       "type": "Otomobil",
       "make": "Subaru",
       "model": "Crosstrek",
-      "body": "hatchback",
+      "body": "suv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -99523,7 +99523,7 @@
       "type": "Otomobil",
       "make": "Subaru",
       "model": "XV",
-      "body": "hatchback",
+      "body": "suv",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -109306,6 +109306,21 @@
     {
       "type": "Otomobil",
       "make": "Toyota",
+      "model": "Avensis Verso",
+      "body": "hatchback",
+      "years": [],
+      "engines": [],
+      "fuels": [],
+      "transmissions": [],
+      "trims": [],
+      "engineDetails": [],
+      "provenance": [
+        "VehiclesDB"
+      ]
+    },
+    {
+      "type": "Otomobil",
+      "make": "Toyota",
       "model": "Avensis",
       "years": [],
       "engines": [
@@ -110486,6 +110501,21 @@
       "make": "Toyota",
       "model": "Corolla Se",
       "body": "sedan",
+      "years": [],
+      "engines": [],
+      "fuels": [],
+      "transmissions": [],
+      "trims": [],
+      "engineDetails": [],
+      "provenance": [
+        "VehiclesDB"
+      ]
+    },
+    {
+      "type": "Otomobil",
+      "make": "Toyota",
+      "model": "Corolla Verso",
+      "body": "hatchback",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -111828,7 +111858,7 @@
       "type": "Otomobil",
       "make": "Toyota",
       "model": "Hiace",
-      "body": "hatchback",
+      "body": "van",
       "years": [],
       "engines": [],
       "fuels": [],
@@ -114374,6 +114404,21 @@
       "make": "Toyota",
       "model": "Yaris Cross",
       "body": "suv",
+      "years": [],
+      "engines": [],
+      "fuels": [],
+      "transmissions": [],
+      "trims": [],
+      "engineDetails": [],
+      "provenance": [
+        "VehiclesDB"
+      ]
+    },
+    {
+      "type": "Otomobil",
+      "make": "Toyota",
+      "model": "Yaris Verso",
+      "body": "hatchback",
       "years": [],
       "engines": [],
       "fuels": [],

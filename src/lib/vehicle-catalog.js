@@ -4699,7 +4699,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Audi",
     "model": "E-Tron",
-    "body": "hatchback",
+    "body": "suv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -27059,6 +27059,21 @@ export const vehicleCatalog=[
     ]
   },
   {
+    "type": "Otomobil",
+    "make": "Ford",
+    "model": "E-250",
+    "body": "hatchback",
+    "years": [],
+    "engines": [],
+    "fuels": [],
+    "transmissions": [],
+    "trims": [],
+    "engineDetails": [],
+    "provenance": [
+      "VehiclesDB"
+    ]
+  },
+  {
     "type": "Kamyon",
     "make": "Ford",
     "model": "E-350",
@@ -31039,7 +31054,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Ford",
     "model": "Mustang Mach-E",
-    "body": "hatchback",
+    "body": "suv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -31597,7 +31612,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Ford",
     "model": "Ranger",
-    "body": "hatchback",
+    "body": "pickup",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -56435,7 +56450,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Kia",
     "model": "Carnival",
-    "body": "hatchback",
+    "body": "mpv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -60927,6 +60942,21 @@ export const vehicleCatalog=[
     ]
   },
   {
+    "type": "Otomobil",
+    "make": "Mazda",
+    "model": "B2300",
+    "body": "hatchback",
+    "years": [],
+    "engines": [],
+    "fuels": [],
+    "transmissions": [],
+    "trims": [],
+    "engineDetails": [],
+    "provenance": [
+      "VehiclesDB"
+    ]
+  },
+  {
     "type": "Panelvan",
     "make": "Mazda",
     "model": "B2500",
@@ -60944,21 +60974,6 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Mazda",
     "model": "B2600",
-    "body": "hatchback",
-    "years": [],
-    "engines": [],
-    "fuels": [],
-    "transmissions": [],
-    "trims": [],
-    "engineDetails": [],
-    "provenance": [
-      "VehiclesDB"
-    ]
-  },
-  {
-    "type": "Otomobil",
-    "make": "Mazda",
-    "model": "B3000 Ffv",
     "body": "hatchback",
     "years": [],
     "engines": [],
@@ -70822,21 +70837,6 @@ export const vehicleCatalog=[
     ]
   },
   {
-    "type": "Otomobil",
-    "make": "Mercedes-Benz",
-    "model": "D",
-    "body": "sedan",
-    "years": [],
-    "engines": [],
-    "fuels": [],
-    "transmissions": [],
-    "trims": [],
-    "engineDetails": [],
-    "provenance": [
-      "VehiclesDB"
-    ]
-  },
-  {
     "type": "Panelvan",
     "make": "Mercedes-Benz",
     "model": "Daimler",
@@ -78450,7 +78450,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Mitsubishi",
     "model": "Pajero",
-    "body": "hatchback",
+    "body": "suv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -98675,7 +98675,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Subaru",
     "model": "Crosstrek",
-    "body": "hatchback",
+    "body": "suv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -99494,7 +99494,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Subaru",
     "model": "XV",
-    "body": "hatchback",
+    "body": "suv",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -109277,6 +109277,21 @@ export const vehicleCatalog=[
   {
     "type": "Otomobil",
     "make": "Toyota",
+    "model": "Avensis Verso",
+    "body": "hatchback",
+    "years": [],
+    "engines": [],
+    "fuels": [],
+    "transmissions": [],
+    "trims": [],
+    "engineDetails": [],
+    "provenance": [
+      "VehiclesDB"
+    ]
+  },
+  {
+    "type": "Otomobil",
+    "make": "Toyota",
     "model": "Avensis",
     "years": [],
     "engines": [
@@ -110457,6 +110472,21 @@ export const vehicleCatalog=[
     "make": "Toyota",
     "model": "Corolla Se",
     "body": "sedan",
+    "years": [],
+    "engines": [],
+    "fuels": [],
+    "transmissions": [],
+    "trims": [],
+    "engineDetails": [],
+    "provenance": [
+      "VehiclesDB"
+    ]
+  },
+  {
+    "type": "Otomobil",
+    "make": "Toyota",
+    "model": "Corolla Verso",
+    "body": "hatchback",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -111799,7 +111829,7 @@ export const vehicleCatalog=[
     "type": "Otomobil",
     "make": "Toyota",
     "model": "Hiace",
-    "body": "hatchback",
+    "body": "van",
     "years": [],
     "engines": [],
     "fuels": [],
@@ -114345,6 +114375,21 @@ export const vehicleCatalog=[
     "make": "Toyota",
     "model": "Yaris Cross",
     "body": "suv",
+    "years": [],
+    "engines": [],
+    "fuels": [],
+    "transmissions": [],
+    "trims": [],
+    "engineDetails": [],
+    "provenance": [
+      "VehiclesDB"
+    ]
+  },
+  {
+    "type": "Otomobil",
+    "make": "Toyota",
+    "model": "Yaris Verso",
+    "body": "hatchback",
     "years": [],
     "engines": [],
     "fuels": [],
