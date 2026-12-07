@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T12:03:20.542Z",
+  "generatedAt": "2026-12-07T13:39:55.647Z",
   "sourceFiles": [
     "data/vehicle-catalog-merged.json"
   ],
   "counts": {
     "brands": 36,
-    "models": 5713,
-    "engineVariants": 13739,
-    "trims": 14859,
-    "vehicles": 14859
+    "models": 5715,
+    "engineVariants": 13742,
+    "trims": 14862,
+    "vehicles": 14862
   },
   "vehicles": [
     {
@@ -5265,7 +5265,7 @@
       "make": "Audi",
       "model": "E-Tron",
       "year": null,
-      "body": "hatchback",
+      "body": "suv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -32783,6 +32783,16 @@
     },
     {
       "make": "Ford",
+      "model": "E-250",
+      "year": null,
+      "body": "hatchback",
+      "engine": null,
+      "fuel": null,
+      "transmission": null,
+      "trim": null
+    },
+    {
+      "make": "Ford",
       "model": "E-350",
       "year": null,
       "body": null,
@@ -39375,7 +39385,7 @@
       "make": "Ford",
       "model": "Mustang Mach-E",
       "year": null,
-      "body": "hatchback",
+      "body": "suv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -39755,7 +39765,7 @@
       "make": "Ford",
       "model": "Ranger",
       "year": null,
-      "body": "hatchback",
+      "body": "pickup",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -64165,7 +64175,7 @@
       "make": "Kia",
       "model": "Carnival",
       "year": null,
-      "body": "hatchback",
+      "body": "mpv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -68053,6 +68063,16 @@
     },
     {
       "make": "Mazda",
+      "model": "B2300",
+      "year": null,
+      "body": "hatchback",
+      "engine": null,
+      "fuel": null,
+      "transmission": null,
+      "trim": null
+    },
+    {
+      "make": "Mazda",
       "model": "B2500",
       "year": null,
       "body": null,
@@ -68064,16 +68084,6 @@
     {
       "make": "Mazda",
       "model": "B2600",
-      "year": null,
-      "body": "hatchback",
-      "engine": null,
-      "fuel": null,
-      "transmission": null,
-      "trim": null
-    },
-    {
-      "make": "Mazda",
-      "model": "B3000 Ffv",
       "year": null,
       "body": "hatchback",
       "engine": null,
@@ -75463,16 +75473,6 @@
     },
     {
       "make": "Mercedes-Benz",
-      "model": "D",
-      "year": null,
-      "body": "sedan",
-      "engine": null,
-      "fuel": null,
-      "transmission": null,
-      "trim": null
-    },
-    {
-      "make": "Mercedes-Benz",
       "model": "Daimler",
       "year": null,
       "body": null,
@@ -81055,7 +81055,7 @@
       "make": "Mitsubishi",
       "model": "Pajero",
       "year": null,
-      "body": "hatchback",
+      "body": "suv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -112565,7 +112565,7 @@
       "make": "Subaru",
       "model": "Crosstrek",
       "year": null,
-      "body": "hatchback",
+      "body": "suv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -113065,7 +113065,7 @@
       "make": "Subaru",
       "model": "XV",
       "year": null,
-      "body": "hatchback",
+      "body": "suv",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -123513,6 +123513,16 @@
     },
     {
       "make": "Toyota",
+      "model": "Avensis Verso",
+      "year": null,
+      "body": "hatchback",
+      "engine": null,
+      "fuel": null,
+      "transmission": null,
+      "trim": null
+    },
+    {
+      "make": "Toyota",
       "model": "Avensis",
       "year": null,
       "body": null,
@@ -126573,6 +126583,16 @@
     },
     {
       "make": "Toyota",
+      "model": "Corolla Verso",
+      "year": null,
+      "body": "hatchback",
+      "engine": null,
+      "fuel": null,
+      "transmission": null,
+      "trim": null
+    },
+    {
+      "make": "Toyota",
       "model": "Corolla",
       "year": null,
       "body": null,
@@ -128645,7 +128665,7 @@
       "make": "Toyota",
       "model": "Hiace",
       "year": null,
-      "body": "hatchback",
+      "body": "van",
       "engine": null,
       "fuel": null,
       "transmission": null,
@@ -132796,6 +132816,16 @@
       "model": "Yaris Cross",
       "year": null,
       "body": "suv",
+      "engine": null,
+      "fuel": null,
+      "transmission": null,
+      "trim": null
+    },
+    {
+      "make": "Toyota",
+      "model": "Yaris Verso",
+      "year": null,
+      "body": "hatchback",
       "engine": null,
       "fuel": null,
       "transmission": null,
