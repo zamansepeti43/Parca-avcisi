@@ -1,6 +1,6 @@
 // AUTO-GENERATED. DO NOT HAND-EDIT.
 // Source: https://www.sifirarababul.com/markalar
-// Refreshed: 2026-12-07T11:48:40.899Z
+// Refreshed: 2026-12-14T17:44:05.237Z
 export const turkeyCurrentModelRegistry = [
   {
     "make": "Alfa Romeo",
@@ -148,7 +148,8 @@ export const turkeyCurrentModelRegistry = [
       "Logan ( Essential ), ₺1.328.000",
       "modeli, ₺1.328.000",
       "Sandero",
-      "Sandero Stepway"
+      "Sandero Stepway",
+      "Striker"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -394,11 +395,11 @@ export const turkeyCurrentModelRegistry = [
     "make": "Omoda & Jaecoo",
     "models": [
       "JAECOO 7",
-      "modeli, ₺2.300.000",
+      "JAECOO 7 ( Revive ), ₺2.150.000",
+      "modeli, ₺2.150.000",
       "OMODA 5",
-      "OMODA 5 ( Ultima ), ₺2.300.000",
       "OMODA 7",
-      "SUV tercihi ₺2.300.000"
+      "SUV tercihi ₺2.150.000"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -504,15 +505,15 @@ export const turkeyCurrentModelRegistry = [
       "Enyaq",
       "Enyaq Coupé",
       "Fabia",
-      "Fabia ( Premium ), ₺1.772.700",
+      "Fabia ( Premium ), ₺1.840.500",
       "Kamiq",
       "Karoq",
       "Kodiaq",
-      "modeli, ₺1.772.700",
+      "modeli, ₺1.840.500",
       "Octavia",
       "Scala",
       "Superb",
-      "SUV tercihi ₺1.962.800"
+      "SUV tercihi ₺1.963.700"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -543,9 +544,9 @@ export const turkeyCurrentModelRegistry = [
     "make": "Tesla",
     "models": [
       "Model Y",
-      "Model Y ( Model Y Arkadan Çekiş ), ₺2.474.985",
-      "modeli, ₺2.474.985",
-      "SUV tercihi ₺2.474.985"
+      "Model Y ( Model Y Arkadan Çekiş ), ₺3.229.332",
+      "modeli, ₺3.229.332",
+      "SUV tercihi ₺3.229.332"
     ],
     "source": "SifirArabaBul-2026"
   },
@@ -608,13 +609,14 @@ export const turkeyCurrentModelRegistry = [
     "models": [
       "EC40",
       "EC40 BLACK EDITION",
+      "ES90",
       "EX30",
-      "EX30 ( ULTRA ), ₺2.347.670",
-      "EX30 CROSS COUNTRY",
+      "EX30 ( ULTRA ), ₺2.472.390",
       "EX40",
       "EX40 BLACK EDITION",
-      "modeli, ₺2.347.670",
-      "SUV tercihi ₺2.347.670",
+      "EX60",
+      "modeli, ₺2.472.390",
+      "SUV tercihi ₺2.472.390",
       "V60",
       "XC60",
       "XC60 BLACK EDITION",
