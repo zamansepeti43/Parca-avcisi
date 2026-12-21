@@ -1,6 +1,6 @@
 // AUTO-GENERATED. DO NOT HAND-EDIT.
 // Source: https://www.sifirarababul.com/markalar
-// Refreshed: 2026-12-14T17:44:05.237Z
+// Refreshed: 2026-12-21T09:15:55.340Z
 export const turkeyCurrentModelRegistry = [
   {
     "make": "Alfa Romeo",
